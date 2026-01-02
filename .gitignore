@@ -1,0 +1,76 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Database
+*.sqlite
+*.db
+data.json
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+*.bak
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+validation-logs/
+logs/
+
+# Test coverage
+coverage/
+*.lcov
+.nyc_output/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Docker
+.dockerignore
+
+# Compiled TypeScript
+*.js.map
+
+# Kafka/Zookeeper data (if running locally)
+kafka-data/
+zookeeper-data/
+
+# DynamoDB Local data
+dynamodb-local-data/
+shared-local-instance.db
+
+# JWT secrets and sensitive keys
+secrets/
+*.pem
+*.key
+*.cert
+
+# Backup files
+*.backup
+*.old
